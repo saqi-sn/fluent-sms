@@ -70,6 +70,7 @@ function fluentsms_init() {
     require_once __DIR__ . '/includes/providers/mellipayamak-provider.php';
     require_once __DIR__ . '/includes/providers/smsir-provider.php';
     require_once __DIR__ . '/includes/providers/kavenegar-provider.php';
+    require_once __DIR__ . '/includes/providers/farazsms-provider.php';
 
     // Load actions last as they depend on providers
     require_once __DIR__ . '/includes/actions/sendsmsaction.php';
