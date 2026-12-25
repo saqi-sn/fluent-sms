@@ -43,6 +43,7 @@ class ProviderManager {
         $this->registerProvider(new MellipayamakProvider());
         $this->registerProvider(new SmsirProvider());
         $this->registerProvider(new KavenegarProvider());
+        $this->registerProvider(new FarazSMSProvider());
         do_action('fluentsms_register_sms_providers', $this);
     }
 
